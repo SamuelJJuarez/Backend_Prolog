@@ -1,0 +1,8 @@
+# virtual environment
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
